@@ -1,0 +1,9 @@
+{
+  "model": "V7",
+  "eps": 5096,
+  "wins": 450,
+  "win_avg": "127",
+  "win_min": 100,
+  "lose_avg": "43",
+  "elapsed": "3793s"
+}

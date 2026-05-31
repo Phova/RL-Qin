@@ -1,0 +1,9 @@
+{
+  "model": "V8",
+  "eps": 104,
+  "wins": 11,
+  "win_avg": "130",
+  "win_min": 125,
+  "lose_avg": "58",
+  "elapsed": "87s"
+}

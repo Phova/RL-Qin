@@ -1,0 +1,1 @@
+{"model": "V8 30M", "win": 13, "best": 124, "avg_win": 132, "avg_lose": 89}
